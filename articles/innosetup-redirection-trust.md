@@ -6,6 +6,16 @@ topics: ["innosetup", "python", "uv", "windows"]
 published: false
 ---
 
+## 登場人物
+
+先に、この記事に出てくるものを整理しておきます。
+
+- **LocalTTSBridge**：筆者が個人開発している Windows 向け TTS ブリッジ。この記事の不具合の当事者。複数の TTS エンジンを内蔵サーバーとして起動し、統一した HTTP API で叩けるようにするアプリです
+- **Irodori-TTS**：LocalTTSBridge が起動する TTS エンジンの1つ。Python 製で、今回はこのサーバーが立ち上がらなかった
+- **Inno Setup**：LocalTTSBridge の配布インストーラを作っているツール。バージョン 6.3 以降の postinstall 起動（インストール直後の「起動する」）が、今回の引き金です
+- **uv**：Python の環境構築ツール。LocalTTSBridge の `.venv` は uv で作っています。その `python.exe` が trampoline（実体へのランチャー）であることが、話の核になります
+- **Hugging Face キャッシュ**：Irodori-TTS のモデル置き場（`%USERPROFILE%\.cache\huggingface\hub`）。内部がシンボリックリンクだらけで、2つ目の地雷になりました
+
 ## 何が起きたか
 
 個人開発している Windows 向け TTS ブリッジ「LocalTTSBridge」の新バージョン（v0.3.0）を、公式配布インストーラでクリーンインストール検証していたときの話です。
