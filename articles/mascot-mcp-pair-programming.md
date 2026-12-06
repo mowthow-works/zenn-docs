@@ -1,5 +1,5 @@
 ---
-title: "一人開発なのにペアプロ状態になった話 — Desktop MascotをMCPサーバーにした理由"
+title: "個人開発者が無料のスーパーレビューアを手に入れた話 — Desktop MascotをMCPサーバーにした理由"
 emoji: "🎭"
 type: "tech"
 topics: ["mcp", "antigravity", "gemini", "muse", "tauri"]
