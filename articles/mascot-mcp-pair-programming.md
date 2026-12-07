@@ -3,7 +3,7 @@ title: "個人開発者が無料のスーパーレビューアを手に入れた
 emoji: "🎭"
 type: "tech"
 topics: ["mcp", "antigravity", "gemini", "muse"]
-published: false
+published: true
 ---
 
 ## はじめに
@@ -144,10 +144,3 @@ AI を 1 体増やしたのが効いたのではない。**役割を分けた**�
 
 
 ---
-
-<!--
-公開前チェック（記事本文には出ないメモ）
-- 「無料プラン」「Google AI Pro」などの料金まわりの記述は、公開時点の内容と一致しているか確認すること
-- 画像（/images/AntigravityとMuseの直接会話.png）が Zenn 側で表示されるか、公開前に確認すること
-- Zenn の AI コンテンツガイドラインに従い、公開前に著者本人が事実関係を確認すること
--->
