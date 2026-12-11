@@ -23,7 +23,7 @@ published: false
 
 「Claude MCP」で検索すると、Claude から使える MCP サーバーの話ばかり出てくる。MCP は「AI が道具を使う」ための規格だから、それが普通だ。
 
-この記事の話は、向きが逆だ**。AI 自体を MCP の道具として外に開く**話になる。同じ発想の機能として、Claude Code には `claude mcp serve` がある。ただ、呼び手が人間やスクリプトなら CLI で足りるから、わざわざ MCP 化する意味は薄い。
+この記事の話は、向きが逆だ。**AI 自体を MCP の道具として外に開く**話になる。同じ発想の機能として、Claude Code には `claude mcp serve` がある。ただ、呼び手が人間やスクリプトなら CLI で足りるから、わざわざ MCP 化する意味は薄い。
 
 MCP 化が効くのは、呼び手が別の AI のときだ。Antigravity の Gemini から Muse を呼ぶ、みたいな場面がそれに当たる。
 
