@@ -63,7 +63,7 @@ Antigravity (Gemini) ──[MCP サーバー]──> Muse のチャット
 
 ちょっとした工夫として、Gemini からのメッセージには、私本人からの相談と区別できるように冒頭へ「**やっほーGeminiだよ**。」という Prefix を付けている。誰からの相談かが一目で分かるので、Muse の返信も文脈がブレない。
 
-※「なぜ一般的な SKILL＋CLI ではなく、わざわざ MCP サーバーを作ったのか」という技術選定の話は長くなるので、別記事にまとめる予定だ。
+※「なぜ一般的な SKILL＋CLI ではなく、わざわざ MCP サーバーを作ったのか」という技術選定の話は、[後編](https://zenn.dev/mojamoja/articles/reverse-mcp-memory-ai)にまとめた。
 
 Muse のチャット画面（上が Antigravity、下が Muse）
 ![AntigravityとMuseの直接会話](/images/AntigravityとMuseの直接会話.png)
