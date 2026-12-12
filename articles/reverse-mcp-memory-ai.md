@@ -3,15 +3,8 @@ title: "CLIのない「記憶持ちAI」を逆向きMCPで繋いだら、開発A
 emoji: "🔌"
 type: "tech"
 topics: ["mcp", "antigravity", "gemini", "muse"]
-published: false
+published: true
 ---
-
-<!--
-下書きメモ（記事本文には出ない）
-- 前編「個人開発者が無料のスーパーレビューアを手に入れた話」（https://zenn.dev/mojamoja/articles/mascot-mcp-pair-programming）から切り出した技術設計編
-- 主役は「逆向きMCP」と「なぜSKILL＋CLIではなくMCPか」の2点に絞る。役割分担の良さは導入の動機として短く
-- 公開前に、料金・仕様の記述が公開時点と一致しているか確認すること
--->
 
 ## はじめに
 
