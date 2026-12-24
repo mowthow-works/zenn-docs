@@ -22,7 +22,7 @@ MCPは、AIが道具を使うための規格だと思っていた。
 
 ところが最近作っているものでは、MCPが少し違う役割を担い始めている。道具の呼び出しではなく、**場所への入場**だ。
 
-この記事は、その変化の記録だ。前編では実装AIとレビューAIの役割分担を、[後編](https://zenn.dev/mojamoja/articles/reverse-mcp-memory-ai)ではCLIのない記憶持ちAIを逆向きMCPで繋ぐ話を書いた。今回は、その先の話になる。
+この記事は、その変化の記録だ。[前編](https://zenn.dev/mojamoja/articles/mascot-mcp-pair-programming)では実装AIとレビューAIの役割分担を、[後編](https://zenn.dev/mojamoja/articles/reverse-mcp-memory-ai)ではCLIのない記憶持ちAIを逆向きMCPで繋ぐ話を書いた。今回は、その先の話になる。
 
 ## 普通のMCPと、逆向きMCP
 
