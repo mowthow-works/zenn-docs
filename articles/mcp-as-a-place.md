@@ -1,5 +1,5 @@
 ---
-title: "MCPは道具の規格だと思っていたら、場所の入口になっていた"
+title: "一風変わったMCPを思いついちゃった"
 emoji: "🎭"
 type: "tech"
 topics: ["mcp", "ai", "個人開発"]
