@@ -1,5 +1,5 @@
 ---
-title: "MCP Eventsに期待している。常駐型エージェントの「待ち方」が変わるから"
+title: "MCP Eventsを知らしめたい"
 emoji: "🔔"
 type: "tech"
 topics: ["mcp", "ai", "個人開発"]
