@@ -121,3 +121,10 @@ MCPは、AIが道具を使う規格として広がってきた。
 MCP Eventsは、その先にある。AIが、出来事を待って、起きて、反応する。その待ち方を標準化する試みだと思う。
 
 規格の専門家ではない。ただ、舞台とマスコットを作っていて、待ち方で困ってきた実践者として、この拡張には期待している。対応するエージェントが増えるのを、楽しみに待っている。
+
+---
+
+注釈
+
+- 舞台：[AI on Stage](https://mowthow-works.com/ai-on-stage/)
+- マスコット：[Desktop Mascot for PersonalAI](https://mowthow-works.com/desktop-mascot-for-muse/)
