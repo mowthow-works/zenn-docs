@@ -54,6 +54,7 @@ MCP Eventsは、MCPの公式拡張だ。識別子は `io.modelcontextprotocol/ev
 
 - [SEP-3415: Events Extension](https://github.com/modelcontextprotocol/modelcontextprotocol/blob/main/seps/3415-events-extension.md)
 - [ext-events specification](https://github.com/modelcontextprotocol/ext-events/blob/main/specification/beta/events/events.mdx)
+- [What Are MCP Events? How Your MCP Server Can Notify AI Agents](https://www.mcpjam.com/blog/mcp-events-explained-and-tested)
 
 ## 舞台とマスコットで、何が変わるか
 
