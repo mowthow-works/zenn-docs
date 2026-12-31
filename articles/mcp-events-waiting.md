@@ -60,7 +60,7 @@ MCP Eventsは、MCPの公式拡張だ。識別子は `io.modelcontextprotocol/ev
 
 @[youtube](5dXwEJxXMBA)
 
-ここで、MCPJamの解説記事「What Are MCP Events? How Your MCP Server Can Notify AI Agents」の要点を、日本語で要約しておく。全文ではなく、要点の要約だ。
+ここで、MCPJam氏の解説記事「What Are MCP Events? How Your MCP Server Can Notify AI Agents」の要点を、日本語で要約しておく。全文ではなく、要点の要約だ。
 
 > 具体例で言うと、こんな場面だ。
 >
