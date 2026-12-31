@@ -56,6 +56,10 @@ MCP Eventsは、MCPの公式拡張だ。識別子は `io.modelcontextprotocol/ev
 - [ext-events specification](https://github.com/modelcontextprotocol/ext-events/blob/main/specification/beta/events/events.mdx)
 - [What Are MCP Events? How Your MCP Server Can Notify AI Agents](https://www.mcpjam.com/blog/mcp-events-explained-and-tested)
 
+動画でも解説されている。
+
+@[youtube](5dXwEJxXMBA)
+
 ## 舞台とマスコットで、何が変わるか
 
 私が期待しているのは、待ち方の標準化だ。
